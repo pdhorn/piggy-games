@@ -31,5 +31,15 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "overrides": {
+    "websocket-driver": "^0.8.3"
+  },
+  "resolutions": {
+    "websocket-driver": "^0.8.3"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^9.5.0"
   }
 }
